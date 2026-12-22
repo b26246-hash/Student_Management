@@ -2,4 +2,11 @@ print("Welcome to Student Management System")
 
 name = input("Enter your name: ")
 
-print("Hello" , name)
+roll_no = input("Enter your roll number:")
+
+branch = input("Enter your branch:")
+
+print("\n----- Student Details -----")
+print("Name:" , name)
+print("Roll number:" , roll_no)
+print("Branch:" , branch)
