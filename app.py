@@ -1,4 +1,4 @@
-print("Welcome to Student Management System")
+print("Welcome to My Updated Student Management System")
 
 name = input("Enter your name: ")
 
